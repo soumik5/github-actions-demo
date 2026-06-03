@@ -1,12 +1,21 @@
-name: My First Workflow
+name: Linux Commands
 
 on:
   push:
 
 jobs:
-  hello-job:
+  linux-job:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Print Message
-        run: echo "Hello GitHub Actions"
+      - name: Show Date
+        run: date
+
+      - name: Show Current User
+        run: whoami
+
+      - name: Show Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
